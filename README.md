@@ -23,7 +23,7 @@ The goal is not perfection, but iteration, experimentation, and understanding ho
 
 ## Stack
 
-- **Framework:** [Next.js](https://nextjs.org/) 15.5.27
+- **Framework:** [Next.js](https://nextjs.org/) 15.5.29
 - **Language:** TypeScript
 - **UI Library:** React
 - **Linting:** ESLint 8 with a temporarily retained `eslint-config-next` 14.2.35 configuration; see [SECURITY.md](SECURITY.md) for the compatibility reason
