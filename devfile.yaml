@@ -6,7 +6,7 @@ metadata:
 components:
   - name: node
     container:
-      image: quay.io/devfile/universal-developer-image:ubi9-latest@sha256:41b2af7b928ca5d4d97455ce12407e8586b8129d1f7b1f44f3da5292c4f1bcbb
+      image: quay.io/devfile/universal-developer-image:ubi9-latest@sha256:959369621dc362f8800bad639ee77beef27b09851fd529f71c2d32d33ccc922a
       command: ["tail", "-f", "/dev/null"]
       mountSources: true
       memoryLimit: 2Gi
