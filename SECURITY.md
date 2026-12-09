@@ -96,7 +96,7 @@ The repository configures the following security controls. Check the dated [modu
 - Do not assume dependencies are vulnerability-free or current based on this document.
 - Run `npm audit` before each deployment and review findings against the lockfile and affected code paths. Avoid `npm audit fix --force` without reviewing the proposed version changes, since it can introduce breaking downgrades.
 - Keep the lockfile committed and review automated dependency update alerts.
-- **Temporary lint-toolchain compatibility:** The project uses `eslint-config-next` 14.2.35 with ESLint 8.57.1 alongside Next.js 15.5.27. This keeps the config within its supported ESLint 8 peer range and avoids the newer config's plugin/`fast-glob` path reintroducing unpatched `braces`. Local lint and build pass. Monitor upstream for a patched compatible config/plugin release and revisit this pairing when available.
+- **Temporary lint-toolchain compatibility:** The project uses `eslint-config-next` 14.2.35 with ESLint 8.57.1 alongside Next.js 15.5.29. This keeps the config within its supported ESLint 8 peer range and avoids the newer config's plugin/`fast-glob` path reintroducing unpatched `braces`. Local lint and build pass. Monitor upstream for a patched compatible config/plugin release and revisit this pairing when available.
 
 ---
 
