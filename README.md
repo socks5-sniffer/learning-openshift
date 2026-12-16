@@ -23,10 +23,10 @@ The goal is not perfection, but iteration, experimentation, and understanding ho
 
 ## Stack
 
-- **Framework:** [Next.js](https://nextjs.org/) 15.5.27
+- **Framework:** [Next.js](https://nextjs.org/) 15.5.29
 - **Language:** TypeScript
 - **UI Library:** React
-- **Linting:** ESLint 8 with a temporarily retained `eslint-config-next` 14.2.35 configuration; see [SECURITY.md](SECURITY.md) for the compatibility reason
+- **Linting:** ESLint 9 with the Next.js Core Web Vitals flat config
 - **Deployment Platform:** Red Hat OpenShift
 
 ---
@@ -89,7 +89,7 @@ For a public sandbox deployment or a browser-based development workspace, see
 - `middleware.ts` – per-request Content-Security-Policy nonce handling
 - `playwright.config.ts` – production browser test configuration
 - `tsconfig.json` – TypeScript configuration
-- `.eslintrc.json` – ESLint configuration
+- `eslint.config.mjs` – ESLint configuration
 - `Dockerfile` and `.dockerignore` – production standalone container build
 - `devfile.yaml` – Dev Spaces workspace image, tools, tasks, and endpoint
 - `openshift/` – deployment template, verified sandbox record, and operating guide

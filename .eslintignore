@@ -1,5 +1,0 @@
-.next/
-node_modules/
-.venv/
-playwright-report/
-test-results/

@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/nodejs-22:latest@sha256:e52f879096f28d9a6cfb308b3bf2c71c0fc35caec613060bbe41dac054002831 AS build
+FROM registry.access.redhat.com/ubi9/nodejs-22:latest@sha256:06f5f49a1f94a0ff6822de8b99a62717945ec227883c914d9371a84103612ea4 AS build
 
 WORKDIR /opt/app-root/src
 ENV NEXT_TELEMETRY_DISABLED=1 NEXT_STANDALONE=1
@@ -7,7 +7,7 @@ RUN npm ci --include=dev
 COPY --chown=1001:0 . .
 RUN npm run build
 
-FROM registry.access.redhat.com/ubi9/nodejs-22-minimal:latest@sha256:03b7dd64cafaaca5019c4cc1c36e05140b1650dab6cd5c4ab1fde9d88c0537ca AS runtime
+FROM registry.access.redhat.com/ubi9/nodejs-22-minimal:latest@sha256:9bc9d54f10843939a83296f618f826ce7532071d6d99136bd27b475a2696d568 AS runtime
 
 WORKDIR /opt/app-root/src
 ENV NODE_ENV=production \
