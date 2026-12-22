@@ -96,7 +96,7 @@ The repository configures the following security controls. Check the dated [modu
 - Do not assume dependencies are vulnerability-free or current based on this document.
 - Run `npm audit` before each deployment and review findings against the lockfile and affected code paths. Avoid `npm audit fix --force` without reviewing the proposed version changes, since it can introduce breaking downgrades.
 - Keep the lockfile committed and review automated dependency update alerts.
-- The ESLint 9 flat config uses `eslint-config-next` 16.5.1. CI audits the full lockfile, including development dependencies.
+- The ESLint 9 flat config uses `eslint-config-next`. See `package-lock.json` for the exact version. CI audits the full lockfile, including development dependencies.
 
 ---
 
