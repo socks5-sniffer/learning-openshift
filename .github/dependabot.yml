@@ -53,6 +53,10 @@ updates:
   # Enable version updates for GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"
+    groups:
+      codeql:
+        patterns:
+          - "github/codeql-action*"
     schedule:
       interval: "monthly"
     labels:
