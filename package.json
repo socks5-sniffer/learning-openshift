@@ -20,7 +20,7 @@
     "@types/node": "^18.19.130",
     "@types/react": "^18.3.28",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.5.1",
+    "eslint-config-next": "16.5.3",
     "typescript": "^5.6.3",
     "@playwright/test": "^1.65.2"
   },
