@@ -23,7 +23,7 @@ The goal is not perfection, but iteration, experimentation, and understanding ho
 
 ## Stack
 
-- **Framework:** [Next.js](https://nextjs.org/) 15.5.29
+- **Framework:** [Next.js](https://nextjs.org/) 15.5.31
 - **Language:** TypeScript
 - **UI Library:** React
 - **Linting:** ESLint 9 with the Next.js Core Web Vitals flat config
